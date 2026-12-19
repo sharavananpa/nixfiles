@@ -20,18 +20,11 @@
       "opencode"
     ];
     casks = [
-      "kitty"
-      "discord"
       "excalidrawz"
-      "vlc"
       "cloudflare-warp"
       "gimp"
-      "obsidian"
       "citrix-workspace"
-      "keka"
-      "librewolf"
       "helium-browser"
-      "scroll-reverser"
     ];
     taps = [
       "homebrew/homebrew-core"

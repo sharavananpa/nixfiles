@@ -12,6 +12,10 @@
   home.homeDirectory = "/Users/shar";
   nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [
     "vscode"
+    "antigravity-cli"
+    "antigravity-hub"
+    "obsidian"
+    "keka"
   ];
 
   # This value determines the Home Manager release that your configuration is
@@ -21,7 +25,7 @@
   # You should not change this value, even if you update Home Manager. If you do
   # want to update the value, then make sure to first check the Home Manager
   # release notes.
-  home.stateVersion = "25.05"; # Please read the comment before changing.
+  home.stateVersion = "26.11"; # Please read the comment before changing.
 
   # The home.packages option allows you to install Nix packages into your
   # environment.
@@ -44,6 +48,9 @@
     librewolf
     vscode
     aria2
+    antigravity-cli
+    antigravity-hub
+    obsidian
 
     # # It is sometimes useful to fine-tune packages, for example, by applying
     # # overrides. You can do that directly here, just don't forget the
@@ -57,6 +64,10 @@
     # (pkgs.writeShellScriptBin "my-hello" ''
     #   echo "Hello, ${config.home.username}!"
     # '')
+  ] ++ lib.optionals pkgs.stdenv.hostPlatform.isDarwin [
+    pkgs.vlc-bin
+    pkgs.keka
+    pkgs.scroll-reverser
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage

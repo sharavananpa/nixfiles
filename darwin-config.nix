@@ -21,7 +21,6 @@
     ];
     casks = [
       "kitty"
-      "syncplay"
       "discord"
       "excalidrawz"
       "vlc"
@@ -29,10 +28,9 @@
       "gimp"
       "obsidian"
       "citrix-workspace"
-      "chromium"
       "keka"
-      "qbittorrent"
       "librewolf"
+      "helium-browser"
       "scroll-reverser"
     ];
     taps = [

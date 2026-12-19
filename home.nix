@@ -34,6 +34,7 @@
     bat
     ripgrep
     fastfetch
+    feh
     fd
     btop
     nerd-fonts.jetbrains-mono
@@ -42,6 +43,7 @@
     nodejs_24
     librewolf
     vscode
+    aria2
 
     # # It is sometimes useful to fine-tune packages, for example, by applying
     # # overrides. You can do that directly here, just don't forget the
@@ -193,4 +195,6 @@
     enable = true;
     enableGitIntegration = true;
   };
+
+  programs.yt-dlp.enable = true;
 }
